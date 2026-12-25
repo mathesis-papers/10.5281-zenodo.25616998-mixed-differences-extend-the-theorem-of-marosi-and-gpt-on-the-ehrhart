@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 103164,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8691cca6ffcc92f4b7cc224b4725620107d0682bb6f397b95617af5b393bf482",
+      "sha256": "8691cca6ffcc92f4b7cc224b4725620107d0682bb6f397b95617af5b393bf482"
+    },
+    "source": {
+      "bytes": 14961,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "3b4b06991cf8802bc87e7003850e81d1b9a7a8a359f2d865d9684d6a3795e04b",
+      "sha256": "3b4b06991cf8802bc87e7003850e81d1b9a7a8a359f2d865d9684d6a3795e04b"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the single-swap theorem of Marosi and GPT (2026, p. 1) on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang (arXiv:2411.18695v2, §5, Conjecture 5.3, p. 29) to mixed differences by decomposing linear extensions into intervals. At each selected cut we subtract the value for unequal letters from that for equal letters. Start a new group whenever successive cut indices differ by at least three. For r ≥ 1 groups, every nonzero mixed difference in dimension d has strictly positive coefficients in degrees 1 through d after translating t to t+r-1. This integer shift is sharp. For one cut we determine the minimum gain in h* and all equality cases.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 103164,
+      "sha256": "8691cca6ffcc92f4b7cc224b4725620107d0682bb6f397b95617af5b393bf482",
+      "url": "/api/v1/collected-papers/ehrhart-suffix-swap/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T00:14:32.787222234Z",
+    "record": "ehrhart-suffix-swap",
+    "repository_name": "10.5281-zenodo.25616998-mixed-differences-extend-the-theorem-of-marosi-and-gpt-on-the-ehrhart",
+    "source": {
+      "bytes": 14961,
+      "sha256": "3b4b06991cf8802bc87e7003850e81d1b9a7a8a359f2d865d9684d6a3795e04b",
+      "url": "/api/v1/collected-papers/ehrhart-suffix-swap/files/source?version=1"
+    },
+    "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T00:14:32.787222234Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "ehrhart-suffix-swap"
+  }
+}

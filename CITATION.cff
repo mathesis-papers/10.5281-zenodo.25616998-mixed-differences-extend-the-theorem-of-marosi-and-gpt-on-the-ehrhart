@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/ehrhart-suffix-swap?version=1"
+license: "CC-BY-4.0"

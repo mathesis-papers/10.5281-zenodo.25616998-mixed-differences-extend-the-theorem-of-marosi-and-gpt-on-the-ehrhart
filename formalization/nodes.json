@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "For a generalized snake with $n$ letters after $\\varepsilon$, its order\npolytope's $h^*$-polynomial is the sum over interval partitions of\nlevels $0,\\ldots,n$ of the products of the singleton weights $1+z$ and\nthe Dyck word weights \\eqref{weights}, with\n$x_i=1$ for equal consecutive letters $u_{i-1},u_i$ and $x_i=0$\notherwise. Before substitution the sum is multiaffine in\n$x_2,\\ldots,x_n$ with nonnegative coefficients. The same positivity\nholds for the number of linear extensions with any prescribed descent\nset relative to decreasing vertex number.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "Let $2\\le j\\le n$ and let the generalized snake word\n$w=\\varepsilon u_1\\cdots u_n$ have $u_{j-1}\\ne u_j$.\nFlip all letters from $u_j$ onward to obtain $v$.\nThe difference $\\Delta H=h^*(v;z)-h^*(w;z)$ of the order polytope\nnumerators satisfies\n\\begin{equation}\n \\Delta H\\ \\ge_{\\rm coeff}\\ z(1+z)A_{j-2}A_{n-j},\n\\end{equation}\nwhere the comparison is coefficientwise and $A_m$ counts tilings of\n$m$ sites with singleton weight $1+z$ and domino weight $z$.\nEquality holds exactly when every other agreement\n$u_{i-1}=u_i$ in $w$ has $|i-j|=2$, in particular for alternating $w$. If the two maximal constant runs\nmeeting at this cut have lengths $a,b$, then $[z]\\Delta H=ab$ and\nthe Ehrhart polynomials satisfy, for $d=2n+4$,\n\\[\n L(v;t)-L(w;t)=\\sum_{m=2}^{d} b_m\\binom{t+1}{m},\n \\qquad b_m\\ge ab\\binom{d-2}{m-2}.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "Let $d\\ge2$ be an integer and $0\\le s\\le d/2$ an integer.\nSuppose $c_0,\\ldots,c_s$ are nonnegative real numbers, not all zero,\nwith $c_i=c_{s-i}$. Then\n\\[\n [t^k]\\sum_{i=0}^s c_i\\binom{t+d-i}{d}>0\n \\qquad\\left(\\tfrac12 d\\log 5\\le k\\le d,\\ k\\in\\mathbb Z\\right),\n\\]\nwhere $\\log$ denotes the natural logarithm.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s4",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "Let $w=\\varepsilon u_1\\cdots u_n$ be a generalized snake word,\n$d=2n+4$ and $2\\le j\\le n$. Let $v$ be obtained by flipping $L,R$\nfrom $u_j$ onward. For the Ehrhart polynomials of the order polytopes\nand every integer $d(\\log 5)/2\\le k\\le d$,\n\\[\n [t^k]L(v;t)<[t^k]L(w;t)\\quad\\text{if }u_{j-1}=u_j,\n\\]\nand the inequality reverses if $u_{j-1}\\ne u_j$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s5",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "For a snake with $n$ letters, let $S\\subseteq\\{2,\\ldots,n\\}$ be nonempty.\nStarting with the order polytope Ehrhart polynomial, apply in turn\nfor each $i\\in S$ the operation of subtracting the value at $x_i=0$\n(disagreement) from that at $x_i=1$ (agreement). Call the result $P(t)$,\nkeeping all other agreement indicators fixed in $\\{0,1\\}$. Let $r$ be one plus the\nnumber of gaps of at least three between successive elements of $S$.\nThen $P=0$ exactly when a gap of two has its intervening indicator\nfixed at zero. Otherwise\n\\[\n [t^k]P(t+r-1)>0\\qquad (1\\le k\\le 2n+4).\n\\]\nFor each $r$ the shift $r-1$ is best possible among uniform nonnegative\ninteger shifts.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:ehrhart-suffix-swap:1:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee0e026ae35bb899d295677dc4877a47e0188d00",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean"
+      },
+      "lineage": "collected:ehrhart-suffix-swap:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "ehrhart-suffix-swap",
+      "scope": "in_scope",
+      "statement": "Adjoin chains of $a,b\\ge0$ elements below and above a generalized\nsnake with $n$ letters by ordinal sum. In dimension $D=2n+4+a+b$,\nflipping a suffix starting at the second of two equal adjacent letters\nstrictly decreases every ordinary Ehrhart coefficient of degrees\n$1$ through $D$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang",
+      "toolchain": null,
+      "version": 1,
+      "work": "ehrhart-suffix-swap"
+    }
+  ]
+}

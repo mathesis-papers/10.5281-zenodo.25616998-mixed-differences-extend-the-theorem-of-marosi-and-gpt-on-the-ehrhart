@@ -1,0 +1,500 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Order polytopes of generalized snakes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Mixed differences extend the theorem of Marosi and GPT\\
+on the Ehrhart suffix-swap conjecture of\\
+Lee, Vindas-Meléndez and Wang}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend the single-swap theorem of Marosi and GPT (2026, p.~1)
+on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang
+(arXiv:2411.18695v2, \S5, Conjecture~5.3, p.~29) to mixed differences
+by decomposing linear extensions into intervals.
+At each selected cut we subtract the value for unequal letters from that
+for equal letters. Start a new group whenever successive cut indices differ
+by at least three. For $r\ge1$ groups, every nonzero mixed difference in
+dimension $d$ has strictly positive coefficients in degrees $1$ through $d$
+after translating $t$ to $t+r-1$. This integer shift is sharp.
+For one cut we determine the minimum gain in $h^*$ and all equality cases.
+\end{abstract}
+
+\section{The direction of the swap}
+For a generalized snake word $w=\varepsilon u_1\cdots u_n$, with
+$u_i\in\{L,R\}$, write $L(w;t)$ for the Ehrhart polynomial of its
+order polytope. Breaking an agreement between adjacent letters by a
+suffix swap strictly decreases every nonconstant coefficient through
+the dimension \cite[theorem, p.~1]{marosi}. For iterated differences
+the spacing of the cuts controls the translation needed for positivity.
+
+Write $[t^k]$ for coefficient extraction. The operation $\varphi_i$
+interchanges letters from position $i$ onward, counting $\varepsilon$
+as position one and leaving it fixed \cite[Definition~4.17, p.~26]{lee}.
+Lee, Vindas-Meléndez and Wang state Conjecture~5.3 \cite[\S5, p.~29]{lee}
+as follows.
+\begin{quote}
+\textquotedblleft For $k>0$, the following coefficient-wise inequality holds:
+\[
+ [t^k]L(\varphi_i(\mathbf w);t)\le [t^k]L(\mathbf w,t).\text{\textquotedblright}
+\]
+\end{quote}
+The preceding sentence draws a parallel with Theorem~4.19
+\cite[p.~26]{lee}. Its interior swaps start at $u_j$ with $u_{j-1}=u_j$.
+The distinction matters. For example, $\varphi_3(\varepsilon RL)=\varepsilon RR$.
+Subtracting the polynomials in \cite[Example~2.10, pp.~8--9]{lee}
+and using $\varepsilon LR\simeq\varepsilon RL$
+\cite[Remark~2.8, p.~7]{lee} gives
+\begin{equation}\label{ex}
+ L(\varepsilon RR;t)-L(\varepsilon RL;t)
+ =\binom{t+7}{8}+\binom{t+6}{8}
+ =\frac{2(t+3)}{8!}\prod_{a=0}^{6}(t+a).
+\end{equation}
+Every coefficient of degrees one through eight increases. The leading
+coefficient changes from $12/8!$ to $14/8!$. In fact, the strict increase
+in volume at any unequal pair follows by applying von Bell et al.\
+\cite[Lemma~3.9, p.~8]{bell} to the inverse swap. Their $f_j$ is
+$\varphi_{j+1}$ in the indexing above.
+
+Marosi and GPT \cite[pp.~1, 3--4]{marosi} refute the unrestricted
+display at $t=1$ and prove the equal-letter version by grouping overlapping
+levels of a map. Torres \cite[Theorem~1, p.~1, and p.~2]{torres}
+gives the run-length formula below and a separate proof for the top
+three degrees. Our decomposition keeps every descent position.
+
+\section{Linear extensions by consecutive levels}
+Here are the covers from \cite[Definitions~3.1--3.2, p.~5]{bell} and
+\cite[Definitions~2.1--2.2, p.~3]{lee}, grouped by level. Between a
+maximum $0$ and a minimum $2n+3$ lie pairs
+$(F_i,G_i)=(2i+1,2i+2)$, indexed $i=0,\ldots,n$ from top to bottom.
+The maximum covers both vertices of level zero, and both vertices of
+level $n$ cover the minimum. For $1\le i\le n$, let $D_{i-1}$ be
+$G_{i-1}$ if $i=1$ and $u_1=R$, or if $i\ge2$ and $u_{i-1}=u_i$.
+Otherwise let it be $F_{i-1}$. Write $C_{i-1}$ for the other vertex
+in that pair. With lower endpoint first, the remaining covers are
+\[
+ F_i\prec C_{i-1},D_{i-1},\qquad G_i\prec D_{i-1}.
+\]
+Global complementation interchanges $F_0,G_0$
+\cite[Remark~2.8, p.~7]{lee}. Thus the isomorphism
+type depends only on $E=\{j:2\le j\le n,\ u_{j-1}=u_j\}$.
+Flipping the suffix starting at $u_j$ for $j\ge2$ toggles exactly $j$.
+
+The order polytope consists of weakly order-preserving maps to $[0,1]$.
+Its lattice points after dilation by $t\in\mathbb Z_{\ge0}$ are the
+corresponding maps to $\{0,\ldots,t\}$ \cite[Definition~1.1, p.~10,
+and Theorem~4.1, p.~15]{stan}. Put $d=2n+4$ and write $L_E(t)=L(w;t)$.
+Define the $h^*$-polynomial by
+\[
+ H_E(z)=(1-z)^{d+1}\sum_{t\ge0} L_E(t)z^t .
+\]
+Fix the order of decreasing vertex number, which lists levels from
+bottom to top. In a linear extension (a list respecting the partial
+order), a descent is an adjacent reversal of this fixed order,
+hence a numerical ascent. We recall Stanley's order-polytope descent
+formula \cite[Theorem~2.1, p.~3]{braun} in the labeling of
+\cite[Lemma~4.2 and Remark~4.3, p.~15]{lee}.
+In Stanley's order polynomial take $m=t+1$ and divide the series by $z$
+\cite[Lemma~3.15.3, pp.~342--343, and Theorem~3.15.8, (3.65), p.~345]{ec}.
+Sorting a map by value and breaking ties in the fixed order gives a
+unique extension. Conversely, its values must increase weakly along
+the list and strictly at descents. Subtracting the number of preceding
+descents from each value gives a weakly increasing list in $[0,t-s]$
+for an extension with $s$ descents. Adding back the offsets inverts
+the construction. Stars and bars and the binomial series now give
+\begin{equation}\label{series}
+ H_E(z)=\sum_{\pi}z^{s(\pi)},\qquad
+ L_E(t)=\sum_{s=0}^d [z^s]H_E(z)\binom{t+d-s}{d},
+\end{equation}
+where $\pi$ ranges over linear extensions, $s(\pi)$ counts descents,
+and the binomial is zero for $0\le t<s$.
+
+The recurrences in \cite[Theorem~4.14, p.~24]{lee} and
+\cite[Theorem~3.5, p.~8]{braun} use the last constant run.
+For $2\le i\le n$ introduce variables $x_i$ to be set to $1$ if
+$u_{i-1}=u_i$ and $0$ otherwise. Partition the levels $0,\ldots,n$ into
+intervals. Give a singleton weight $1+z$. Give an interval $[p-1,q]$,
+$1\le p\le q\le n$, weight
+\begin{equation}\label{weights}
+ N_{q-p+1}(z)\prod_{i=p+1}^q x_i,\qquad
+ N_r(z)=\sum_W z^{\#\{\text{occurrences of }UD\text{ in }W\}},
+\end{equation}
+where $W$ ranges over words with $r$ letters $U$ and $r$ letters $D$
+having at least as many $U$'s as $D$'s in each prefix (Dyck words).
+Thus $N_r$ is the Narayana polynomial in the peak convention
+\cite[Definition~4.1, p.~15]{lee}, \href{https://oeis.org/A001263}{OEIS A001263}.
+A constant word gives a ladder. With $r-2$ letters its numerator
+is $N_r(z)/z$ for $r\ge2$ \cite[Theorem~4.9, p.~21]{lee}, including the initial
+diamond for $r=2$. Empty products are one.
+A polynomial is multiaffine in $x_2,\ldots,x_n$ if it has degree at
+most one in each $x_i$ separately.
+
+For instance, on three levels the singleton tiling gives $(1+z)^3$,
+the two tilings with a pair give $2z(1+z)$, and the full block gives
+$x_2(z+z^2)$. Changing $x_2$ from zero to one thus accounts for
+the numerator change in \eqref{ex}.
+
+\begin{theorem}\label{blocks}
+For a generalized snake with $n$ letters after $\varepsilon$, its order
+polytope's $h^*$-polynomial is the sum over interval partitions of
+levels $0,\ldots,n$ of the products of the singleton weights $1+z$ and
+the Dyck word weights \eqref{weights}, with
+$x_i=1$ for equal consecutive letters $u_{i-1},u_i$ and $x_i=0$
+otherwise. Before substitution the sum is multiaffine in
+$x_2,\ldots,x_n$ with nonnegative coefficients. The same positivity
+holds for the number of linear extensions with any prescribed descent
+set relative to decreasing vertex number.
+\end{theorem}
+
+\begin{proof}
+In a linear extension mark the boundary between levels $i-1,i$
+if some vertex of level $i-1$ precedes one of level $i$. A mark forces the four vertices to occur in the order
+$F_i,C_{i-1},G_i,D_{i-1}$ by the covers.
+At an unmarked boundary the entire lower part precedes the upper part,
+since every vertex belongs to a chain through all levels. Cutting there
+separates independent lists with no descent between them. A singleton
+level has two orders, contributing $1+z$.
+
+Suppose the marked boundaries in a block are $p,\ldots,q$. For
+$p<i\le q$ the two neighboring marks force $C_{i-1}=F_{i-1}$,
+since $F_{i-1}$ precedes $G_{i-1}$. This is precisely $x_i=1$.
+Conversely, under these agreements put $r=q-p+1$ and form two lists
+\[
+ (X_1,\ldots,X_{r+1})=(F_q,\ldots,F_p,C_{p-1}),\qquad
+ (Y_1,\ldots,Y_{r+1})=(G_q,\ldots,G_p,D_{p-1}).
+\]
+The required four-vertex orders are exactly
+$X_k<X_{k+1}<Y_k<Y_{k+1}$ in list order for $1\le k\le r$.
+They impose all internal covers. Thus we interleave the two lists,
+requiring $X_{k+1}$ before $Y_k$. Delete the initial $X_1$ and final
+$Y_{r+1}$ and record $X$ as $U$ and $Y$ as $D$. The prefix condition
+is exactly the extra requirement, so reinserting the endpoints inverts
+the construction. If $X_a$ is immediately followed by $Y_b$, then $a\ge b+1$, so
+the step goes down and is a descent. Within either list the steps go up, and $Y_b$ followed by $X_a$
+requires $a\ge b+2$ and also goes up. The deleted endpoints
+adjoin steps of the same type, so the descents correspond precisely to
+$UD$ in the Dyck word.
+
+Different intervals use disjoint variables. Even the positions of the
+descents depend only on block sizes, singleton orders and Dyck words.
+Keeping just the choices with a specified descent set proves the last
+assertion.
+\end{proof}
+
+\section{Sharp change at one position}
+Write $A_m$ for the total weight on $m$ consecutive levels when all
+agreement variables vanish. Only singletons and pairs remain, giving
+$A_0=1$, $A_1=1+z$ and
+$A_m=(1+z)A_{m-1}+zA_{m-2}$ for $m\ge2$.
+This is the Delannoy recurrence for the regular (alternating) snake \cite[Theorem~4.8, p.~19]{lee},
+\cite[eq.~(5) and Corollary~3.6, p.~9]{braun}.
+
+\begin{corollary}\label{sharp}
+Let $2\le j\le n$ and let the generalized snake word
+$w=\varepsilon u_1\cdots u_n$ have $u_{j-1}\ne u_j$.
+Flip all letters from $u_j$ onward to obtain $v$.
+The difference $\Delta H=h^*(v;z)-h^*(w;z)$ of the order polytope
+numerators satisfies
+\begin{equation}\label{lower}
+ \Delta H\ \ge_{\rm coeff}\ z(1+z)A_{j-2}A_{n-j},
+\end{equation}
+where the comparison is coefficientwise and $A_m$ counts tilings of
+$m$ sites with singleton weight $1+z$ and domino weight $z$.
+Equality holds exactly when every other agreement
+$u_{i-1}=u_i$ in $w$ has $|i-j|=2$, in particular for alternating $w$. If the two maximal constant runs
+meeting at this cut have lengths $a,b$, then $[z]\Delta H=ab$ and
+the Ehrhart polynomials satisfy, for $d=2n+4$,
+\[
+ L(v;t)-L(w;t)=\sum_{m=2}^{d} b_m\binom{t+1}{m},
+ \qquad b_m\ge ab\binom{d-2}{m-2}.
+\]
+\end{corollary}
+\begin{proof}
+Theorem~\ref{blocks} shows that the gain consists of all surviving
+terms containing $x_j$. It is smallest when all other variables vanish.
+Then the block using $x_j$ must be $[j-2,j]$, contributing
+$N_2=z+z^2$. The remaining levels give \eqref{lower}.
+An agreement one step away allows a block with four levels
+using both variables. One at distance at least three allows two disjoint
+three-level blocks. Either gives an extra positive term, taking singletons
+elsewhere. At distance two the three-level blocks overlap, and one
+block using both variables would require the intervening agreement.
+If all other agreements are at distance two, no additional term
+can therefore survive. This proves the equality criterion.
+
+Each nonsingleton block has at least one peak, so for the linear
+term there must be just one such block.
+It spans a constant substring of $v$ containing positions $j-1,j$,
+with $a$ choices of left end and $b$ of right end. Each
+contributes one Dyck word with a single peak.
+
+Torres \cite[Theorem~1, p.~1]{torres} gives the same $ab$ as the
+first $\gamma$-coefficient, the coefficient of $z/(1+z)^2$ in
+$\Delta H/(1+z)^{n+1}$ expressed in that variable.
+The count also follows
+from \cite[Lemma~3.3 and Remark~3.4, p.~6]{bell}. Each of the $b$
+letters in the second run adds $a$ more upper ideals after the flip,
+and \eqref{series} at $t=1$ counts upper ideals.
+Here an upper ideal contains every element above any of its members.
+Finally, by \eqref{series} and Vandermonde's identity,
+\[
+ b_m=\sum_{s=1}^{n+1} [z^s]\Delta H\binom{d-s-1}{d-m}.
+\]
+Indeed each block contributes degree at most its size, and the constant
+terms cancel. Terms with $m<2$ vanish. Keeping $s=1$ gives the bound.
+\end{proof}
+
+The weak inequality $\Delta H\ge_{\rm coeff}0$ follows by reversing the swap in
+\cite[Theorem~4.19, p.~26]{lee}. Formula~\eqref{lower} quantifies it
+in every degree from $1$ through $n$, since singleton tilings alone
+give $z(1+z)^{n-1}$. At $n=2$ it gives exactly the numerator $z+z^2$
+in \eqref{ex}. More generally, define $\Delta_i f=f|_{x_i=1}-f|_{x_i=0}$.
+Every mixed difference in distinct variables has nonnegative coefficients
+at Boolean values of the remaining variables. Indeed each step retains
+the monomials containing that variable and removes the variable from them.
+This works even at fixed descent set. For $S\subseteq\{2,\ldots,n\}$
+write $\Delta_S=\prod_{i\in S}\Delta_i$, with the empty product acting
+as the identity. We use the same differences for $L_E$ via \eqref{series}.
+
+\section{High degrees without translation}
+A shifted binomial in \eqref{series} can have negative coefficients.
+Symmetry allows us to control a range of powers of $t$ uniformly.
+
+\begin{lemma}\label{transfer}
+Let $d\ge2$ be an integer and $0\le s\le d/2$ an integer.
+Suppose $c_0,\ldots,c_s$ are nonnegative real numbers, not all zero,
+with $c_i=c_{s-i}$. Then
+\[
+ [t^k]\sum_{i=0}^s c_i\binom{t+d-i}{d}>0
+ \qquad\left(\tfrac12 d\log 5\le k\le d,\ k\in\mathbb Z\right),
+\]
+where $\log$ denotes the natural logarithm.
+\end{lemma}
+\begin{proof}
+Put $p(t)=\prod_{\ell=1}^d(t+\ell-s/2)$ and $B=d/2$, strictly
+above its largest root. For $k<d$, the derivative estimate of Marcus
+\cite[Theorem~1.4, p.~3]{rav}, in the form proved by Ravichandran
+\cite[Proposition~3.2, p.~9]{rav}, gives
+$\max\operatorname{root}(p^{(k)})\le B-k/\Phi$.
+Indeed, taking $\Phi=p'(B)/p(B)$ sets the inverse logarithmic derivative
+in that proposition equal to $B$. Now
+\[
+ \Phi=\sum_{\ell=1}^d\frac1{B-s/2+\ell}
+ <\int_0^d\frac{dx}{B-s/2+x}
+ \le \log 5 .
+\]
+Thus $B-k/\Phi<0$ in the stated range. Rolle's theorem makes all
+roots of $p^{(k)}$ real, so they are all negative. Its leading coefficient is positive, so $p^{(k)}(0)>0$.
+This also holds at $k=d$. Thus all coefficients of $p$ in the indicated
+range are positive. Pair shifts $i$ and $s-i$ and write $u=s/2-i$.
+In $p(t+u)+p(t-u)$ the odd powers of $u$ cancel and each coefficient
+in that range remains positive, since it uses only coefficients of
+the same or higher degree. Dividing by $d!$ and averaging with weights
+$c_i$ proves the assertion.
+\end{proof}
+
+The next argument for high degrees uses symmetry alone in addition
+to numerator monotonicity. For one cut the all-degree result is
+\cite[theorem, p.~1]{marosi}. The two highest degrees already follow
+from volume and reflection. Comparing terms of degree $d-1$ in
+$L(w;t)=L(w;-n-4-t)$ \cite[Theorem~2.9(2), p.~7]{lee} gives
+$[t^{d-1}]L=\tfrac12 d(n+4)[t^d]L$ for $d=2n+4$.
+
+\begin{theorem}\label{high}
+Let $w=\varepsilon u_1\cdots u_n$ be a generalized snake word,
+$d=2n+4$ and $2\le j\le n$. Let $v$ be obtained by flipping $L,R$
+from $u_j$ onward. For the Ehrhart polynomials of the order polytopes
+and every integer $d(\log 5)/2\le k\le d$,
+\[
+ [t^k]L(v;t)<[t^k]L(w;t)\quad\text{if }u_{j-1}=u_j,
+\]
+and the inequality reverses if $u_{j-1}\ne u_j$.
+\end{theorem}
+\begin{proof}
+Every $H_E$ is symmetric about degree $(n+1)/2$
+\cite[p.~7, before Remark~2.8]{lee}. Indeed the reflection
+$L_E(t)=L_E(-n-4-t)$ of \cite[Theorem~2.9(2), p.~7]{lee}
+interchanges the terms indexed by $i$ and $n+1-i$ in \eqref{series},
+since $d$ is even and $\deg H_E\le n+1$. The binomials are linearly independent by evaluation
+at $t=0,1,\ldots,d$ (a triangular matrix with diagonal one).
+The gain on creating an agreement is therefore symmetric, nonnegative
+and nonzero by Corollary~\ref{sharp}. Apply Lemma~\ref{transfer} with
+$s=n+1$. The reverse swap removes the agreement.
+\end{proof}
+
+By linearity, symmetry passes to mixed differences. Lemma~\ref{transfer}
+therefore gives strict positivity in this range for every
+nonzero mixed difference of Ehrhart polynomials and for each individual
+$L_E$ (whose numerator has constant term one). For individual snakes
+Marosi and GPT \cite[p.~3]{marosi} prove positivity in all degrees as conjectured in
+\cite[Conjecture~5.2, p.~29]{lee}. Braun and Jal
+\cite[Theorem~4.1, p.~9]{braun} proved the real-rootedness of $h^*$
+conjectured in \cite[Conjecture~5.1(1), p.~28]{lee}.
+
+\section{A sharp translation for mixed differences}
+Let $S$ be a nonempty set of agreement indices. In its increasing list
+start a new group at each gap of at least three. The reason for this
+threshold is that a block using $x_i$ occupies at least levels $i-2,i-1,i$.
+For instance, with $S=\{2,5\}$ the mixed difference is
+$L_{\{2,5\}}-L_{\{2\}}-L_{\{5\}}+L_{\varnothing}$ when all other
+indicators vanish. For $n=5$ its linear coefficient is negative, as
+we compute below.
+
+\begin{theorem}\label{shift}
+For a snake with $n$ letters, let $S\subseteq\{2,\ldots,n\}$ be nonempty.
+Starting with the order polytope Ehrhart polynomial, apply in turn
+for each $i\in S$ the operation of subtracting the value at $x_i=0$
+(disagreement) from that at $x_i=1$ (agreement). Call the result $P(t)$,
+keeping all other agreement indicators fixed in $\{0,1\}$. Let $r$ be one plus the
+number of gaps of at least three between successive elements of $S$.
+Then $P=0$ exactly when a gap of two has its intervening indicator
+fixed at zero. Otherwise
+\[
+ [t^k]P(t+r-1)>0\qquad (1\le k\le 2n+4).
+\]
+For each $r$ the shift $r-1$ is best possible among uniform nonnegative
+integer shifts.
+\end{theorem}
+
+\begin{proof}
+By Theorem~\ref{blocks} each surviving partition uses every $x_i$
+with $i\in S$. Call a block retained if its variable set meets $S$. Distinct such blocks must use
+indices at distance at least three. Each group therefore lies in one
+block, whose variables include every intervening index. This proves
+the stated obstruction. In its absence a group from $a$ to $b$ can
+use the block $[a-2,b]$. These blocks are disjoint and we may take
+singletons elsewhere, so a term survives.
+
+Fix the retained blocks of a surviving term, say $m$ of them, with
+$1\le m\le r$. Sum freely over partitions of the remaining stretches
+of levels. This gives a contribution
+\begin{equation}\label{product}
+ z^m Q(z),\qquad Q(z)=\prod_{\nu=1}^c H_\nu(z)
+\end{equation}
+to $\Delta_S H_E$. Indeed, a retained block of $b$ levels contributes
+$N_{b-1}(z)$, or $z$ times the ladder numerator of degree $b-2$.
+Each nonempty free stretch of $b$ levels contributes the snake numerator
+of degree $b$ with its prescribed internal agreements, by
+Theorem~\ref{blocks} after reindexing. Every Boolean pattern is realized
+by choosing the first letter and then successively keeping or changing it.
+These degrees follow also from the singleton tiling and the degree
+bound in Corollary~\ref{sharp}'s proof. Thus $c\le2m+1$ and
+$h=\deg Q=n+1-2m$.
+
+Put $d=2n+4$. The snakes in \eqref{product} together have $2h+2c\le d$
+vertices. Take their ordinal sum, placing all vertices of each summand
+below all vertices of the next, and append singletons to reach $d$.
+Its numerator is $Q$. Indeed, extensions concatenate without descents
+at the joins if we concatenate the fixed orders too, by \eqref{series}
+and \cite[p.~2]{lee}, \cite[p.~3]{marosi}.
+
+We use the weak order polynomial result of Marosi and GPT
+\cite[pp.~1--3]{marosi}. For a nonempty poset of size $d$ with numerator
+$Q$ of degree $h$ and $d\ge2h+2$, it gives strict positivity in
+degrees $1,\ldots,d$ of $\Omega(t)=L_Q(t-1)$, where $L_Q$ denotes
+the order polytope Ehrhart polynomial, provided
+\[
+ ((v+1)/2)^h Q((v-1)/(v+1))
+\]
+has nonnegative coefficients in the basis of Jacobi polynomials
+$P_i^{(1,1)}(v)/P_i^{(1,1)}(1)$.
+This holds for each snake factor with its own degree
+\cite[pp.~1--2]{marosi}. The transforms multiply. These normalized Jacobi polynomials are
+normalized Gegenbauer polynomials for $\lambda=3/2$, so products preserve
+nonnegativity by the Gegenbauer linearization formula
+\href{https://dlmf.nist.gov/18.18.E22}{(DLMF 18.18.22)}, as in
+\cite[p.~1]{marosi}.
+
+By \eqref{series}, multiplying $Q$ by $z^m$ replaces $L_Q(t)$ by
+$L_Q(t-m)=\Omega(t-m+1)$ as polynomials. Hence each contribution to
+$P(t+r-1)$ is $\Omega(t+r-m)$. Since $r-m\ge0$, translation preserves
+strict positivity in all the indicated degrees.
+
+For sharpness take $n=3r-1$, $S=\{2,5,\ldots,3r-1\}$ and all other
+indicators zero. Only the $r$ disjoint triples survive, giving
+$z^r(1+z)^r$. Thus $P(0)=\cdots=P(r-1)=0$ by the series definition.
+A smaller nonnegative integer shift would leave zeros at both $0$ and
+$1$, impossible with strictly positive nonconstant coefficients.
+For $r=2$ this is the example above. Here $d=14$ and the numerator
+is $z^2+2z^3+z^4$. By \eqref{series} the linear coefficient is
+\[
+ \frac1{14}\left(-\binom{13}{1}^{-1}
+ +2\binom{13}{2}^{-1}-\binom{13}{3}^{-1}\right)=-\frac{47}{12012}.
+\]
+\end{proof}
+
+\begin{corollary}
+Adjoin chains of $a,b\ge0$ elements below and above a generalized
+snake with $n$ letters by ordinal sum. In dimension $D=2n+4+a+b$,
+flipping a suffix starting at the second of two equal adjacent letters
+strictly decreases every ordinary Ehrhart coefficient of degrees
+$1$ through $D$.
+\end{corollary}
+\begin{proof}
+The chains preserve the numerator by concatenation
+\cite[p.~2]{lee}, \cite[p.~3]{marosi}. Apply the proof of
+Theorem~\ref{shift} with $d=D$ and $m=r=1$, appending the additional
+singletons. The difference there creates the agreement, so the
+stated swap reverses its sign.
+\end{proof}
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/ee0e026ae35bb899d295677dc4877a47e0188d00/D5/S3/Combinatorics/Geometry/Ehrhart/SnakeSuffixSwapRefutation.lean}{\texttt{SnakeSuffixSwapRefutation.result}}
+negates the unrestricted inequality at $i=3$, $k=8$ using the two
+linear extension counts. The full identity \eqref{ex}, block formula
+and coefficient bounds have written proofs. The accompanying
+\texttt{check.py} compares the block formula with counts from chains
+of order ideals through length seven and checks Theorem~\ref{shift}
+through length eight.
+
+\begin{thebibliography}{9}
+\bibitem{bell} M. von Bell, B. Braun, D. Hanely, K. Serhiyenko, J. Vega,
+A. R. Vindas-Meléndez and M. Yip,
+\emph{Triangulations, Order Polytopes, and Generalized Snake Posets},
+\href{https://doi.org/10.5070/C62359166}{Combinatorial Theory \textbf{2} (2022), no.~3, Paper~10}.
+Locators refer to \href{https://arxiv.org/pdf/2102.11306v1}{arXiv:2102.11306v1} (2021).
+\bibitem{braun} B. Braun and A. Jal,
+\emph{Order polytopes of generalized snake posets are $h^*$-real-rooted},
+\href{https://arxiv.org/pdf/2607.00922v1}{arXiv:2607.00922v1} (2026).
+\bibitem{lee} E. Lee, A. R. Vindas-Meléndez and Z. Wang,
+\emph{Generalized snake posets, order polytopes, and lattice-point enumeration},
+\href{https://doi.org/10.1016/j.disc.2026.115072}{Discrete Mathematics \textbf{349} (2026), no.~9, 115072}.
+See \href{https://arxiv.org/pdf/2411.18695v1}{arXiv:2411.18695v1} (2024).
+Locators refer to \href{https://arxiv.org/pdf/2411.18695v2}{v2} (2026).
+\bibitem{marosi} M. Marosi and GPT,
+\href{https://github.com/Mapika/open-math-agents/blob/562ece1ea25358fcfb6269f1e8008ccef07b378b/research/mo-470929/generalized_snake_swap_positivity.pdf}{\emph{Ordinary Ehrhart coefficients under a generalized-snake suffix swap}},
+28 November 2026. \href{https://github.com/Mapika/math/tree/cb907381a2dcf27708f9b22225be7be02b8c8b1e}{Mapika collection}.
+\bibitem{rav} M. Ravichandran,
+\emph{Principal submatrices, restricted invertibility and a quantitative Gauss-Lucas theorem},
+\href{https://arxiv.org/pdf/1609.04187v2}{arXiv:1609.04187v2} (2017).
+\bibitem{stan} R. P. Stanley, \emph{Two Poset Polytopes},
+\href{https://doi.org/10.1007/BF02187680}{Discrete Comput.\ Geom.\ \textbf{1} (1986), 9--23}.
+\bibitem{ec} R. P. Stanley, \href{https://math.mit.edu/~rstan/ec/ec1.pdf}{\emph{Enumerative Combinatorics}, vol.~1}, second edition, version of 15 July 2011.
+\bibitem{torres} P. Torres,
+\href{https://github.com/ptorrescol/computational-conjectures/blob/53e5489ec1c7c502dde63f6ff3b5369a415bc3cb/investigations/lee-vindas-wang-snake-ehrhart-swap-5-3/note/snake-poset-gamma-swap.pdf}{\emph{Gamma coefficients under snake-poset suffix swaps}}, 14 December 2026.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
