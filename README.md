@@ -5,13 +5,15 @@
 We extend the single-swap theorem of Marosi and GPT (2026, p. 1) on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang (arXiv:2411.18695v2, §5, Conjecture 5.3, p. 29) to mixed differences by decomposing linear extensions into intervals. At each selected cut we subtract the value for unequal letters from that for equal letters. Start a new group whenever successive cut indices differ by at least three. For r ≥ 1 groups, every nonzero mixed difference in dimension d has strictly positive coefficients in degrees 1 through d after translating t to t+r-1. This integer shift is sharp. For one cut we determine the minimum gain in h* and all equality cases.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25616999](https://doi.org/10.5281/zenodo.25616999)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25616998](https://doi.org/10.5281/zenodo.25616998)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [ehrhart-suffix-swap](https://mathesis-omega-research.apps.chrono-ai.fun/papers/ehrhart-suffix-swap?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/ehrhart-suffix-swap?version=1
+Haobo Ma, Wenlin Zhang (2026). Mixed differences extend the theorem of Marosi and GPT on the Ehrhart suffix-swap conjecture of Lee, Vindas-Meléndez and Wang. Mathesis, version 1. https://doi.org/10.5281/zenodo.25616999
 
 ## Statement progress
 
